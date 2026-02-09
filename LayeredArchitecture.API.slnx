@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LayeredArchitecture.API/LayeredArchitecture.API.csproj" />
+  <Project Path="LayeredArchitecture.Application/LayeredArchitecture.Application.csproj" />
+  <Project Path="LayeredArchitecture.Domain/LayeredArchitecture.Domain.csproj" />
+  <Project Path="LayeredArchitecture.Infrastructure/LayeredArchitecture.Infrastructure.csproj" />
+</Solution>
